@@ -222,7 +222,7 @@ faith-specialist-hospital-analysis/
 ## How to Reproduce
 
 1. Create a PostgreSQL database and import the four tables.
-2. Run `faith_hospital_analysis.sql` one section at a time, starting with the backup.
+2. Run [faith_hospital_analysis.sql](https://github.com/onwudiweginikachukwu/Faith-Specialist-Hospital-Patient-Outcomes-Analysis/blob/main/Faith_hospital_analysis.sql) one section at a time, starting with the backup.
 3. Check that the validation query returns 1,478 admissions, an 18.7% DAMA rate and a 19.6% mortality rate.
 4. Open the Power BI file and refresh the data source.
 
@@ -230,8 +230,8 @@ faith-specialist-hospital-analysis/
 
 Onwudiwe Ginikachukwu, Healthcare Data Analyst
 
-[Insert LinkedIn link]
+[LinkedIn link](https://www.linkedin.com/in/onwudiwe-ginikachukwu)
 
-[Insert email address]
+[Email address](onwudiweginikachukwu2020@gmail.com)
 
 This project was completed as part of the Ziontech Hub data analytics programme.
