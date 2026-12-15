@@ -181,7 +181,7 @@ The dashboard has five cards (Total Admissions, DAMA Rate, Mortality Rate, Chron
 
 A dedicated page tells management what we know, what we don't know, what we cannot conclude, and what to do next.
 
-[Insert image: management story page]
+![Management story page](https://github.com/onwudiweginikachukwu/Faith-Specialist-Hospital-Patient-Outcomes-Analysis/blob/main/Fsms.png)
 
 ## Key Findings
 
@@ -216,7 +216,6 @@ faith-specialist-hospital-analysis/
     README.md
     faith_hospital_analysis.sql
     faith_hospital_dashboard.pbix
-    management_report.pdf
     images/
 ```
 
