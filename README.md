@@ -174,7 +174,7 @@ Cases and mortality rate measures were also created for each chronic condition, 
 
 The dashboard has five cards (Total Admissions, DAMA Rate, Mortality Rate, Chronic Disease Prevalence, Total Patients), four charts, and slicers for Specialization, Age Group and Sex.
 
-[Insert image: full dashboard]
+![Full dashboard](https://github.com/onwudiweginikachukwu/Faith-Specialist-Hospital-Patient-Outcomes-Analysis/blob/main/Dashboard%20.png)
 
 
 ### Management story page
